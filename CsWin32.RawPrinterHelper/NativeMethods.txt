@@ -1,0 +1,7 @@
+OpenPrinterA
+ClosePrinter
+StartDocPrinterA
+EndDocPrinter
+StartPagePrinter
+EndPagePrinter
+WritePrinter
